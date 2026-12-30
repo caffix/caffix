@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="578" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="613" class="">
     <defs>
         <style/>
     </defs>
@@ -65,7 +65,7 @@
                 </h2>
                 <div class="row fill-width">
                     <section>
-                        <div class="introduction">Project Leader of @OWASP Amass</div>
+                        <div class="introduction">Founder and project leader of OWASP Amass, an OWASP flagship project. Vice Chairman of the OWASP Projects Committee. Open source security tools in Go.</div>
                     </section>
                 </div>
             </section>
