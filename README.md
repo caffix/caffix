@@ -3,6 +3,8 @@
 <p align="center">
   Founder and project leader of <a href="https://owasp.org/www-project-amass/">OWASP Amass</a>,
   a flagship project of the <a href="https://owasp.org/">OWASP Foundation</a>
+  <br>
+  Vice Chairman of the OWASP Projects Committee
 </p>
 
 <p align="center">
@@ -40,6 +42,9 @@ works to improve the security of software. Everything the project makes is free
 and open to everyone. I present the project at OWASP events and at conferences
 such as DEF CON, and the
 [project page](https://owasp.org/www-project-amass/) says how to take part.
+
+Beyond Amass, I serve the Foundation as Vice Chairman of the OWASP Projects
+Committee.
 
 ## Find me
 
